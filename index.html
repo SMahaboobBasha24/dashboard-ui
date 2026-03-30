@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard UI</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+margin:0;
+}
+
+.container{
+padding:20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:200px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+background:#334155;
+}
+
+.value{
+font-size:28px;
+margin-top:10px;
+}
+
+.label{
+color:#94a3b8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>📊 Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="label">Users</div>
+<div class="value">1,245</div>
+</div>
+
+<div class="card">
+<div class="label">Sales</div>
+<div class="value">₹32,500</div>
+</div>
+
+<div class="card">
+<div class="label">Revenue</div>
+<div class="value">₹85,000</div>
+</div>
+
+<div class="card">
+<div class="label">Orders</div>
+<div class="value">320</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
